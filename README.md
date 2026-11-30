@@ -2,8 +2,8 @@
 
 A premium, high-fidelity, and fully responsive landing page for **Dr. Mahmoud Omran's Specialized Dental Clinic** in Minia, Egypt. Built with modern web technologies to provide a luxury user experience and high conversion for dental services.
 
-## 🚀 Live Demo
-**GitHub Repository**: [Dental-Landing-page](https://github.com/jodx19/Dental-Landing-page.git)
+## 🔗 Repository
+**Source**: [Dental-Landing-page](https://github.com/jodx19/Dental-Landing-page.git)
 
 ---
 
